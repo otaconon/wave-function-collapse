@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://baavh1o0rtr1d"]
+
+[ext_resource type="PackedScene" uid="uid://cw80n1s4mc3li" path="res://scenes/wave_function_collapse.tscn" id="1_w2twt"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="wfc" parent="." instance=ExtResource("1_w2twt")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
